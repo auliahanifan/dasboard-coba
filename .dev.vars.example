@@ -1,0 +1,4 @@
+# Salin file ini menjadi .dev.vars untuk pengujian lokal dengan Google Sheets
+GAS_WEB_APP_URL=""
+# Opsional: kosongkan untuk memakai API_SECRET bawaan yang sudah di-hardcode di Code.gs & api/gas-client.ts
+GAS_API_SECRET=""
